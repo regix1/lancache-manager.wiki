@@ -3,7 +3,7 @@
 LANCache Manager features a comprehensive theme engine that provides complete control over the visual appearance of the interface. This guide covers everything from basic color adjustments to advanced CSS customization.
 
 
-<img width="1005" height="715" alt="Wiki-Page-Themeing-Example" src="https://github.com/user-attachments/assets/48a3cc59-f965-4758-8a0d-3e976ed7de81" />
+<img width="900" height="615" alt="Wiki-Page-Themeing-Example" src="https://github.com/user-attachments/assets/48a3cc59-f965-4758-8a0d-3e976ed7de81" />
 
 
 ## Table of Contents
